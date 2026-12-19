@@ -1,0 +1,6 @@
+{
+  "v": 1,
+  "by": "India Waqt",
+  "note": "Start (Gregorian date, India) of each Hijri month as announced by Indian moon-sighting committees. Add one line when a month is announced: hy = Hijri year, hm = month 1-12, start = first day.",
+  "months": []
+}
